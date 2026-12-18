@@ -178,3 +178,6 @@ footer{padding:28px 0 40px;font-size:14px;color:var(--muted)}
 }
 
 .press .ttl{font-weight:500;font-style:italic}
+blockquote.bio{margin:0 0 14px;padding:14px 20px;border-left:4px solid var(--blue);max-width:var(--measure);font-size:17px;line-height:1.6}
+.name-en{display:block;font-size:.45em;font-weight:500;letter-spacing:0;opacity:.8;margin-top:6px}
+html[lang="ko"] body{word-break:keep-all}
